@@ -485,7 +485,7 @@
       .toast { max-width: 340px; padding: 10px 14px; border-radius: 10px;
         background: rgba(24, 24, 32, 0.94); color: #f4f4f8;
         font: 500 13px/1.45 system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
-        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35); border-left: 3px solid #7c6cff;
+        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35); border-left: 3px solid #ff0000;
         overflow-wrap: anywhere; opacity: 0; transform: translateX(12px);
         transition: opacity .18s ease, transform .18s ease; }
       .toast.show { opacity: 1; transform: none; }
